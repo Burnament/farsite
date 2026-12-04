@@ -4,6 +4,7 @@ site_url: https://burnament.github.io/farsite/
 repo_url: https://github.com/Burnament/farsite
 repo_name: Burnament/farsite
 nav:
+  - Agents: agents.md
   - Overview: index.md
   - Model guide: model.md
   - Research & citations: literature.md
@@ -12,6 +13,7 @@ nav:
   - Examples & QA: examples.md
   - Coordination: coordination.md
   - Operations: operations.md
+  - Public dashboard: https://burnament.github.io/public_dashboard/
 theme:
   name: material
   features:

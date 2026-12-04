@@ -1,5 +1,12 @@
 # Changelog
 
+## Repository roles and agent readiness — 2026-12-04
+
+- Define repository ownership, canonical agent guidance, discovery pointer and append-only public prompt-log conventions.
+- Adopt admin-owned reusable quality checks and Pages delivery while retaining independently managed repository documentation.
+- Link public project communication to `public_dashboard`; keep model/evaluation/operations responsibilities separate.
+- Record validation honestly in prompt logs; no scientific evidence or historical AI use is invented.
+
 ## Model documentation and literature — 2026-12-04
 
 - Specialize README, website identity, navigation and onboarding for FARSITE.
