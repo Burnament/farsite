@@ -1,17 +1,26 @@
-<div class="eyebrow">BURNAMENT / MODEL REPOSITORY TEMPLATE</div>
+<div class="eyebrow">BURNAMENT / FARSITE</div>
 
-# Different fire models.<br>Shared evidence.
+# FARSITE
 
-Compare how simulated fires grow, one perimeter at a time. This repository connects
-model-specific computation to a common record of inputs, geometry and reproducibility.
+**Time-varying perimeter growth.** FARSITE (Fire Area Simulator), developed by Mark Finney, simulates the growth of surface and crown fires across heterogeneous landscapes under changing environmental conditions.
 
-[Run the example](getting-started.md){ .md-button .md-button--primary }
-[Read the contract](contract.md){ .md-button }
+[Model guide](model.md){ .md-button .md-button--primary }
+[Research & citations](literature.md){ .md-button }
 
-!!! info "Template status · synthetic demonstration"
-    No fire simulator or real observations are bundled. Example polygons demonstrate
-    the pipeline; they do not measure model skill. Cloud execution and lake uploads
-    require configuration in each model repository.
+## How this model works
+
+Fire fronts advance through vector wave-front propagation using Huygens-style elliptical growth and linked fire-behaviour models.
+
+**Comparison context.** Empirical submodels and fuel classifications constrain transfer to unfamiliar fuel complexes. Weather interpolation, spotting and suppression assumptions affect results. FARSITE should not be substituted for constant-condition MTT without documenting the change.
+
+[Upstream documentation and software](model.md#authoritative-starting-points)
+
+!!! info "Integration status · shared tools ready"
+    This is the Burnament model integration repository, separate from upstream
+    FARSITE. Native simulator execution is not implemented here. The example below
+    uses synthetic polygons and does not measure FARSITE skill.
+
+[Run the contract example](getting-started.md) · [Read the shared contract](contract.md)
 
 ## From inputs to comparison
 
@@ -35,7 +44,7 @@ model-specific computation to a common record of inputs, geometry and reproducib
 
 </div>
 
-## A visible chain of evidence
+## Synthetic interchange demonstration
 
 The demonstration grows a square from 100 to 300 metres on a side. Its area increases
 from 10,000 to 90,000 m² while its perimeter increases from 400 to 1,200 m.
@@ -51,4 +60,4 @@ The shared layer produces comparable metrics and a provenance-preserving bundle.
 The tournament analysis must also match scenario, observation time, resolution and
 measurement conventions before drawing conclusions.
 
-[Set up a model repository](getting-started.md) · [Data lake and operations](operations.md)
+[Set up this model integration](getting-started.md) · [Data lake and operations](operations.md)

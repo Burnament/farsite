@@ -1,11 +1,11 @@
-# Bring a model to the tournament
+# Get started with FARSITE
 
 ## Run the shared example
 
 ```sh
 python -m venv .venv
 source .venv/bin/activate
-pip install -e '.[dev,elmfire]'
+pip install -e '.[dev]'
 firebench validate examples/run.json
 firebench normalize examples/run.json examples/perimeters.geojson results/demo
 pytest
@@ -15,21 +15,29 @@ mkdocs serve
 The example needs no credentials, model executable or external download. It writes
 four files in `results/demo`; pick a new output directory when rerunning.
 
-## Customize a derived repository
+## Prepare FARSITE
 
-1. Set the site title in `mkdocs.yml`; optionally add your repository URL and Pages URL.
-2. Document the engine version, installation, software license and supported hardware.
-3. Extend `containers/model/Dockerfile` with the engine and its dependencies. Pin the
-   production runtime and record the built image digest; the baseline only runs shared tools.
-4. Add model-specific code in a separate package under `src/` (or standard `R/` for R).
-   Keep `firebench` as the shared interchange layer.
-5. Create scenario manifests for the tournament's agreed fire size classes, forcing,
-   ignition, grid resolution, duration and snapshot cadence. Put realized settings in
-   `parameters`, with units in parameter names or nested unit/value fields.
-6. Implement and test the adapter described in [the contract](contract.md). Never
-   silently repair geometries, change units or drop missing times.
-7. Configure cloud execution and storage following [operations](operations.md), then
-   replace synthetic website examples with reviewed outputs and their provenance.
+Obtain the exact FARSITE implementation through the official fire-model distribution. Pin the executable version, platform and manuals; run its supplied example and verify the perimeter export path before integration.
+
+Use the terms distributed with the exact executable/source release. Government authorship of the research report does not by itself clear every software dependency or dataset.
+
+See the [model guide](model.md) for native inputs, output interpretation, limitations
+and authoritative installation links. Installing this Python package does not install
+FARSITE.
+
+## Complete this repository’s integration
+
+1. Pin the upstream engine and record its software license, platform and hardware.
+2. Extend the baseline container only once the engine build and distribution terms
+   are established; record the production image digest.
+3. Add a separate native adapter under `src/`. Use `farsite` in real manifests and
+   retain `synthetic` in the shared fixture.
+4. Document native-to-polygon conversion, including time units, CRS, thresholds,
+   no-data and clipping. Match the requested scenario and snapshot cadence.
+5. Add a small reference-case adapter check once its expected behaviour is known,
+   then run [contract checks](contract.md) and [request/return checks](coordination.md).
+6. Publish reviewed outputs with their provenance before presenting model results
+   on this site. See [operations](operations.md) for delivery and storage conventions.
 
 ## Container smoke test
 
@@ -47,4 +55,4 @@ docker run --rm -v "$PWD/results:/results" burnament-model \
 ```
 
 Real engine installation, input acquisition, simulator execution and lake publication
-are adapter responsibilities. The template does not claim to execute a fire simulation.
+are adapter responsibilities. This repository does not yet execute a native fire simulation.

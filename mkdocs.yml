@@ -1,12 +1,16 @@
-site_name: Burnament
-site_description: Reproducible fire models, shared perimeter evidence.
+site_name: "Burnament · FARSITE"
+site_description: "FARSITE model context, literature and Burnament integration."
+site_url: https://burnament.github.io/farsite/
+repo_url: https://github.com/Burnament/farsite
+repo_name: Burnament/farsite
 nav:
   - Overview: index.md
+  - Model guide: model.md
+  - Research & citations: literature.md
   - Get started: getting-started.md
   - Shared contract: contract.md
   - Examples & QA: examples.md
   - Coordination: coordination.md
-  - Import ELMFIRE: elmfire-import.md
   - Operations: operations.md
 theme:
   name: material

@@ -1,5 +1,22 @@
 # Changelog
 
+## Model documentation and literature — 2026-12-04
+
+- Specialize README, website identity, navigation and onboarding for FARSITE.
+- Document model formulation, native inputs/outputs, upstream setup, access terms,
+  limitations and the unimplemented native execution/adapter boundary.
+- Add dated OpenAlex one-hop reference/citing-work metadata and Crossref reference
+  deposits, with explicit seed scope, coverage gaps and reusable CSV/JSON downloads.
+- Set synthetic transport fixture target to `Burnament/farsite` while preserving
+  `model_id: synthetic`; retain inherited tools and existing contract behaviour.
+- Retain the shared documentation layout and GitHub Pages workflow; no engine,
+  external model data or published scientific result is introduced.
+- Validation: 47 tests passed; strict MkDocs build and rendered internal links passed.
+  Browser checks confirmed site identity/navigation and no horizontal page overflow at
+  1440 px and 390 px; model research downloads and snapshot integrity were checked.
+  Simulator execution and observed-fire skill remain untested. Changes are local; no
+  repository push or Pages deployment was performed.
+
 ## 0.1.0 — 2026-12-04
 
 - Recast the OASIS documentation starter as a generic Burnament model repository template.

@@ -1,3 +1,8 @@
+!!! note "Inherited utility, not a FARSITE adapter"
+    This page documents ELMFIRE tooling inherited from the common template.
+    Its raster assumptions and historical evidence do not establish compatibility
+    with FARSITE. Use the [model guide](model.md) for this repository’s integration.
+
 # Import existing ELMFIRE arrival outputs
 
 Historical cases live in the separate

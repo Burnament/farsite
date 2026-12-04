@@ -56,8 +56,7 @@ adopted template/contract versions and meaningful deviations in the changelog.
 ## Website
 
 Run `mkdocs serve` locally and `mkdocs build --strict` before merging. Enable GitHub
-Pages once (Settings → Pages → GitHub Actions). Set site identity in `mkdocs.yml` for
-each model. The visual system uses strong typography, dark ink and a warm fire accent;
+Pages once (Settings → Pages → GitHub Actions). Site identity and canonical repository/Pages URLs are set in `mkdocs.yml`. The visual system uses strong typography, dark ink and a warm fire accent;
 exact Impact Media Lab brand assets/type specifications have not been supplied. Existing
 OASIS assets remain in history but are not presented as tournament branding.
 
@@ -66,5 +65,15 @@ OASIS assets remain in history but are not presented as tournament branding.
 Experiment direction and returned-bundle acceptance belong in the independent admin
 repository. This worker receives pinned versioned requests and returns named artifacts;
 see [coordination](coordination.md). Do not make this repository's schema edits the
-unreviewed organization default. The historical arrival importer is documented
-[separately](elmfire-import.md); existing proposal files remain the provenance source.
+unreviewed organization default. The inherited ELMFIRE arrival importer is documented
+[separately](elmfire-import.md); it is not an adapter for other models. Existing proposal
+files remain the provenance source for that ELMFIRE archive.
+
+
+## Literature provenance
+
+The [research page](literature.md) links public model sources and dated bibliographic
+snapshots under `docs/research/`. These contain citation metadata, not model inputs
+or downloaded articles. Administration maintains the reviewed seed catalog and the
+refresh command. Refreshes are explicit network operations; review coverage, count
+changes and unresolved references before updating the narrative.

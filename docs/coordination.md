@@ -21,7 +21,7 @@ must pin its real reviewed SHA and a branch/tag resolving to that SHA. No live w
 has been dispatched by this setup work.
 
 The first supported action is `normalize`, which operates on prepared manifest/polygon
-files already present in the worker checkout. It does **not** run ELMFIRE or fetch data.
+files already present in the worker checkout. It does **not** run FARSITE or fetch data.
 A future `simulate` action must explicitly implement model-specific inputs, cloud runtime,
 cancellation, output validation and failure handling before being added to the schema.
 
@@ -29,7 +29,7 @@ For a local transport-free fixture check:
 
 ```sh
 python -m firebench.exchange examples/request.json results/local-return \
-  --repository Burnament/elmfire --commit 0000000000000000000000000000000000000000
+  --repository Burnament/farsite --commit 0000000000000000000000000000000000000000
 ```
 
 This validates the wiring with synthetic data. An artifact receipt is an integrity record;
