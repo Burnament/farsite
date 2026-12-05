@@ -71,3 +71,9 @@
 - Mark tests and human review accurately. A passing software check does not establish fire-model accuracy or human approval.
 - Shared CI/CD definitions live in Burnament/administration-. Model/scoring/public-site source remains owned here. Changes to shared contracts require administration review.
 - Follow `docs/agents.md` for handoff and prompt-log format; use repository-relative artifact paths and UTC timestamps.
+
+## Tournament rules discovery
+- Before preparing benchmark submissions, read `docs/tournament-rules.md` and `config/tournament-rules.json`, then the linked authoritative administration rulebook. Check the campaign-pinned rules digest. Proposed rules and native smoke tests do not confer ranking eligibility.
+
+## Native optimization evidence
+- Read `docs/optimization.md` and `evidence/optimization-summary.json` before extending the recorded searches. Preserve attempt hashes and failures; do not change fitting windows, infer a clock from output counters, feed future observations into predictors or promote exploratory diagnostics into official ranks.

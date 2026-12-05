@@ -1,0 +1,195 @@
+{
+  "schema_version": "1.0.0",
+  "model_id": "farsite",
+  "scenario_id": "upstream-flatland-adapted-30min",
+  "purpose": "native-smoke",
+  "timestamp": "2026-12-05T16:33:22.458489+00:00",
+  "engine_commit": "4537d60ab013fa91d0b49d8efb385ffb1b3ddd13",
+  "engine_dirty": true,
+  "engine_patch_sha256": "c8c7e4c79ea77acb05fa5cf039f27464e609852ce63b7df1a05f571534425ad3",
+  "executable_sha256": "22bc8649ad6f6db295b78613da2b0b537cb761fa4aec2237a2438fd6e3ba643c",
+  "argv": [
+    "{engine_root}/src/TestFARSITE",
+    "{output}/run.txt"
+  ],
+  "environment": {},
+  "status": "completed",
+  "exit_code": 0,
+  "timed_out": false,
+  "missing_outputs": [],
+  "accounting": {
+    "schema_version": "1.0.0",
+    "review_status": "pending",
+    "parameters": {
+      "coverage": "declared-only; engine defaults not exhaustively expanded",
+      "active_scalar_count": null,
+      "calibrated_scalar_count": null,
+      "declared_scalar_count": 21,
+      "entries": [
+        {
+          "name": "FARSITE_START_TIME",
+          "kind": "fixed",
+          "dimensions": 3
+        },
+        {
+          "name": "FARSITE_END_TIME",
+          "kind": "fixed",
+          "dimensions": 3
+        },
+        {
+          "name": "FARSITE_TIMESTEP",
+          "kind": "fixed",
+          "dimensions": 1
+        },
+        {
+          "name": "FARSITE_DISTANCE_RES",
+          "kind": "fixed",
+          "dimensions": 1
+        },
+        {
+          "name": "FARSITE_PERIMETER_RES",
+          "kind": "fixed",
+          "dimensions": 1
+        },
+        {
+          "name": "FARSITE_MIN_IGNITION_VERTEX_DISTANCE",
+          "kind": "fixed",
+          "dimensions": 1
+        },
+        {
+          "name": "FARSITE_SPOT_GRID_RESOLUTION",
+          "kind": "fixed",
+          "dimensions": 1
+        },
+        {
+          "name": "FARSITE_SPOT_PROBABILITY",
+          "kind": "fixed",
+          "dimensions": 1
+        },
+        {
+          "name": "FARSITE_SPOT_IGNITION_DELAY",
+          "kind": "fixed",
+          "dimensions": 1
+        },
+        {
+          "name": "FARSITE_MINIMUM_SPOT_DISTANCE",
+          "kind": "fixed",
+          "dimensions": 1
+        },
+        {
+          "name": "FARSITE_ACCELERATION_ON",
+          "kind": "fixed",
+          "dimensions": 1
+        },
+        {
+          "name": "FARSITE_FILL_BARRIERS",
+          "kind": "fixed",
+          "dimensions": 1
+        },
+        {
+          "name": "SPOTTING_SEED",
+          "kind": "fixed",
+          "dimensions": 1
+        },
+        {
+          "name": "FUEL_MOISTURES_DATA",
+          "kind": "fixed",
+          "dimensions": 1
+        },
+        {
+          "name": "FOLIAR_MOISTURE_CONTENT",
+          "kind": "fixed",
+          "dimensions": 1
+        },
+        {
+          "name": "CROWN_FIRE_METHOD",
+          "kind": "fixed",
+          "dimensions": 1
+        },
+        {
+          "name": "NUMBER_PROCESSORS",
+          "kind": "fixed",
+          "dimensions": 1
+        }
+      ]
+    },
+    "data": {
+      "coverage": "declared-case-inputs; runtime file reads not traced",
+      "logical_dataset_count": 1,
+      "staged_input_bytes": 168552,
+      "transferred_bytes": null,
+      "datasets": [
+        {
+          "dataset_id": "farsite-upstream-flatland",
+          "version": "4537d60ab013fa91d0b49d8efb385ffb1b3ddd13",
+          "role": "model-input",
+          "assets": [
+            {
+              "path": "examples/flatland/Inputs/a_lcpFiles/flatland.lcp",
+              "sha256": "a63d702ee67bfd5c6d33dcfd02b2be01bca002ddbc27b803266958ee94623b26",
+              "size_bytes": 167316
+            },
+            {
+              "path": "examples/flatland/Inputs/d_weatherFiles/flatland_3mph0deg7hr.raws",
+              "sha256": "2ab17dd718d52e0429fcdf0e664e85daef03da6da93543cbc2c886f230438a5d",
+              "size_bytes": 279
+            },
+            {
+              "path": "examples/flatland/Inputs/b_ignitionFiles/flatland_centerIgnit.dbf",
+              "sha256": "a649b411ac9e74d4776af1275d73a87832eeac98598ddcf44f1a5c33a4eda7eb",
+              "size_bytes": 138
+            },
+            {
+              "path": "examples/flatland/Inputs/b_ignitionFiles/flatland_centerIgnit.shp",
+              "sha256": "b154a89b028346a5f638892e031b070cc4160bf9f56cb036360549eb7f73917d",
+              "size_bytes": 236
+            },
+            {
+              "path": "examples/flatland/Inputs/b_ignitionFiles/flatland_centerIgnit.shx",
+              "sha256": "decd853560dc2f1a3a76d4afd2c251a3da16930d1ae17d5396c7d26ce8f65cb2",
+              "size_bytes": 108
+            },
+            {
+              "path": "examples/flatland/Inputs/b_ignitionFiles/flatland_centerIgnit.prj",
+              "sha256": "1dfc3a3f61405339a516e1b7781f82a3a6d41ca89ece3fd03a41216148233df7",
+              "size_bytes": 475
+            }
+          ]
+        }
+      ],
+      "generated_configuration": [
+        {
+          "path": "case.input",
+          "sha256": "ae8290ffdedd44c0d078a88bc7bc1f0f83d6fc60532a4d18c8a09740855d8961",
+          "size_bytes": 1440
+        },
+        {
+          "path": "run.txt",
+          "sha256": "633accfd4f46a1a3b41136a2d95d40fcc8f071eb4db3b2b434ff04e791b9474c",
+          "size_bytes": 537
+        }
+      ]
+    },
+    "compute": {
+      "wall_seconds": 0.06238074996508658,
+      "cpu_seconds": 0.026798,
+      "peak_process_rss_bytes": 8945664,
+      "scope": "native-local-process-tree",
+      "device": "cpu",
+      "cache_state": "uncontrolled",
+      "scope_limits": "No remote-node, GPU or aggregate-concurrent-memory accounting",
+      "hardware_id": "local-apple-arm64",
+      "architecture": "arm64",
+      "os": "Darwin",
+      "logical_cpus": 16,
+      "accelerator_seconds": null,
+      "compute_usd": null,
+      "preparation_cpu_seconds": null,
+      "training_cpu_seconds": null
+    }
+  },
+  "measurement_implementation_sha256": "ca9910a519a319b6b79596bb6eaf417ec2d10ad397f0f2fd5e466ad17a1bddec",
+  "case_sha256": "7bd12990088cc9f05b05925f181e350e84d5e508a6bd2aff2c3487ddbbf4af7e",
+  "scientific_accuracy_validated": false,
+  "eligible_for_benchmark": false
+}

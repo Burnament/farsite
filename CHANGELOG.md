@@ -51,3 +51,15 @@
   blocking verification of actual legacy rasters and their original metadata.
 - Extend shared tests to 47 cases, with 96% coverage, including request/return rejection and
   a known raster fixture. No remote dispatch, cloud provision or repository push performed.
+
+## 2026-12-05 — Native rules goals
+
+Added model-owned native reporting and full synchronized official-rulebook discovery, plus community benchmark goals. Native status: native-smoke-verified. Effective parameter inventories, historical adaptation and accepted tournament evidence remain incomplete. A real pinned native/component smoke completed; its receipt is explicitly unranked and not scientific validation.
+
+## 2026-12-05 — Organization cleanup
+
+Matched all 17 organization repositories to the role registry; applied scoped workflow/role cleanup, native-cache context exclusions, unused site-payload exclusions and ownership/status documentation corrections. Preserved source history, contract snapshots, offline rules and scientific artifacts. Model workers now delegate centrally; data supply no longer has a model executor. PR/manual CI and main Pages divide quality work; hosted rollout remains pending.
+
+## 2026-12-05 — Benchmark-specific search
+
+Ran model-owned weather-conditioned idealized candidate searches with immutable native receipts, standard geometry probes and analytics diagnostics. 26 native executions are recorded for this model, including failures/replays where present. Dedicated objective controls and later refinements remain unranked; no historical skill, financial ROI, effective-parameter completeness or official tournament acceptance is claimed.

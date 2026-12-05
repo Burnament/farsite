@@ -4,6 +4,9 @@ site_url: https://burnament.github.io/farsite/
 repo_url: https://github.com/Burnament/farsite
 repo_name: Burnament/farsite
 nav:
+  - Optimization: optimization.md
+  - Benchmark goals: benchmark-goals.md
+  - Tournament rules: tournament-rules.md
   - Native execution and accounting: native.md
   - Agents: agents.md
   - Overview: index.md
@@ -33,3 +36,9 @@ extra_css:
   - stylesheets/extra.css
 plugins:
   - search
+
+# Keep inherited concept/brand artwork in Git history, out of current site payloads.
+exclude_docs: |
+  assets/hero.jpg
+  assets/esiil_content/
+  assets/README.md
