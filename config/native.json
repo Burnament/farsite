@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0.0",
+  "model_id": "farsite",
+  "status": "native-smoke-verified",
+  "source_repository": "mbedward/farsite",
+  "engine_commit": "4537d60ab013fa91d0b49d8efb385ffb1b3ddd13",
+  "scope": "public Linux fork with two documented portability fixes; adapted flatland smoke",
+  "access": "public source/release or official platform setup",
+  "native_case": "config/native-case.json",
+  "benchmark_ready": false,
+  "parameter_inventory_complete": false,
+  "accepted_runs": 0
+}

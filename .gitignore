@@ -67,3 +67,6 @@ build/
 /results/*
 !/results/README.md
 .playwright-mcp/
+
+# Local native engine, software cache and private bindings
+.local/
