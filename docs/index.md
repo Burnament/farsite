@@ -61,3 +61,7 @@ The tournament analysis must also match scenario, observation time, resolution a
 measurement conventions before drawing conclusions.
 
 [Set up this model integration](getting-started.md) · [Data lake and operations](operations.md)
+
+## Competition preparation
+
+The [readiness record](competition-readiness.md) links new fixed-horizon native review candidates, historical input staging and remaining acceptance gates. These results remain unranked.

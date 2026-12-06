@@ -51,3 +51,5 @@ Tournament direction comes from the separate
 [administration repository](https://github.com/Burnament/administration-). See
 [request/return coordination](docs/coordination.md) and the
 [inherited ELMFIRE utility](docs/elmfire-import.md), which is not a native adapter for this model.
+
+[Competition readiness and actual review results](docs/competition-readiness.md) — fixed-horizon native cases, historical input access, container verification and remaining approval gates.

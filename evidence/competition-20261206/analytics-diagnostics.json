@@ -1,0 +1,316 @@
+{
+  "schema_version": "1.0.0",
+  "analysis": "exploratory-native-search-v1",
+  "officially_rankable": false,
+  "interpretation": "Per-model bounded idealized probes only. Different horizons, input assumptions and hardware are not an official cross-model competition; no historical or ROI score is inferred.",
+  "models": [
+    {
+      "model_id": "farsite",
+      "attempts": 9,
+      "best_by_objective": {
+        "half": null,
+        "two_thirds": null,
+        "largest": null,
+        "fastest": null,
+        "compute": null
+      },
+      "officially_rankable": false
+    }
+  ],
+  "runs": [
+    {
+      "model_id": "farsite",
+      "candidate_id": "fuel1-seed101",
+      "path": "farsite/results/review-v2-20261206/fuel1-seed101/review/diagnostic.json",
+      "metrics": {
+        "sigma": 0.5109356096518377,
+        "intercept": 0,
+        "scaling_area_ratio": 386316.0,
+        "distance_half": 0.010935609651837708,
+        "distance_two_thirds": 0.15573105701482892,
+        "newly_burned_area_m2": 347683500.0,
+        "fastest_equivalent_radius_m_s": 0.12591354015684558,
+        "initial_area_m2": 900.0,
+        "final_area_m2": 347684400.0,
+        "horizon_s": 86400,
+        "cpu_seconds": 22.018497,
+        "wall_seconds": 22.103674291050993,
+        "scientific_skill": null,
+        "historical_skill": null,
+        "effective_parameter_count": null,
+        "skill_per_cpu_hour": null,
+        "limitations": [
+          "Synthetic constant landscape and repeated daily-statistic forcing; not a historical prediction.",
+          "Raster cell support defines initial burned area; true ignition polygon area is separately declared.",
+          "No accepted campaign, human rights/scenario review or complete effective-parameter inventory."
+        ]
+      },
+      "record_sha256": "3fde7c4d07be98ca5a0666fde25df200dde804c92c1935d7f7a7488cb6979e75",
+      "native_receipt_sha256": "72c6e1aafc8eb3b152c882af5a968966828d92eaa39dd9a8bebf1fbe1fcf7335",
+      "geometry_sha256": "5be6e3820fc1338e7c23bd36a999753f21ab471a41115961fcd077ac037eb825"
+    },
+    {
+      "model_id": "farsite",
+      "candidate_id": "fuel1-seed102",
+      "path": "farsite/results/review-v2-20261206/fuel1-seed102/review/diagnostic.json",
+      "metrics": {
+        "sigma": 0.5109356096518377,
+        "intercept": 0,
+        "scaling_area_ratio": 386316.0,
+        "distance_half": 0.010935609651837708,
+        "distance_two_thirds": 0.15573105701482892,
+        "newly_burned_area_m2": 347683500.0,
+        "fastest_equivalent_radius_m_s": 0.12591354015684558,
+        "initial_area_m2": 900.0,
+        "final_area_m2": 347684400.0,
+        "horizon_s": 86400,
+        "cpu_seconds": 22.025359,
+        "wall_seconds": 22.117492624907754,
+        "scientific_skill": null,
+        "historical_skill": null,
+        "effective_parameter_count": null,
+        "skill_per_cpu_hour": null,
+        "limitations": [
+          "Synthetic constant landscape and repeated daily-statistic forcing; not a historical prediction.",
+          "Raster cell support defines initial burned area; true ignition polygon area is separately declared.",
+          "No accepted campaign, human rights/scenario review or complete effective-parameter inventory."
+        ]
+      },
+      "record_sha256": "928522d4eae26bbdc615ce311f19589594b15279a0545140e282bd8218d5043c",
+      "native_receipt_sha256": "be877c1f9aecbd4db6c9db3a08b568c5bc44b5690b0ec283be28ff3899097b06",
+      "geometry_sha256": "5be6e3820fc1338e7c23bd36a999753f21ab471a41115961fcd077ac037eb825"
+    },
+    {
+      "model_id": "farsite",
+      "candidate_id": "fuel1-seed103",
+      "path": "farsite/results/review-v2-20261206/fuel1-seed103/review/diagnostic.json",
+      "metrics": {
+        "sigma": 0.5109356096518377,
+        "intercept": 0,
+        "scaling_area_ratio": 386316.0,
+        "distance_half": 0.010935609651837708,
+        "distance_two_thirds": 0.15573105701482892,
+        "newly_burned_area_m2": 347683500.0,
+        "fastest_equivalent_radius_m_s": 0.12591354015684558,
+        "initial_area_m2": 900.0,
+        "final_area_m2": 347684400.0,
+        "horizon_s": 86400,
+        "cpu_seconds": 22.509712999999998,
+        "wall_seconds": 22.645952833001502,
+        "scientific_skill": null,
+        "historical_skill": null,
+        "effective_parameter_count": null,
+        "skill_per_cpu_hour": null,
+        "limitations": [
+          "Synthetic constant landscape and repeated daily-statistic forcing; not a historical prediction.",
+          "Raster cell support defines initial burned area; true ignition polygon area is separately declared.",
+          "No accepted campaign, human rights/scenario review or complete effective-parameter inventory."
+        ]
+      },
+      "record_sha256": "59a26aa0a785e0d2ea1a941f2957642835901e10170730f7bf8912a42cabc27d",
+      "native_receipt_sha256": "966e5d474e747cbc8ea69a4fab1d56390f3edbb5da3a2a828c5a0e5c839f5f84",
+      "geometry_sha256": "5be6e3820fc1338e7c23bd36a999753f21ab471a41115961fcd077ac037eb825"
+    },
+    {
+      "model_id": "farsite",
+      "candidate_id": "fuel4-seed101",
+      "path": "farsite/results/review-v2-20261206/fuel4-seed101/review/diagnostic.json",
+      "metrics": {
+        "sigma": 0.5108384846199056,
+        "intercept": 0,
+        "scaling_area_ratio": 649081.0,
+        "distance_half": 0.010838484619905553,
+        "distance_two_thirds": 0.15582818204676108,
+        "newly_burned_area_m2": 584172000.0,
+        "fastest_equivalent_radius_m_s": 0.16123629577214663,
+        "initial_area_m2": 900.0,
+        "final_area_m2": 584172900.0,
+        "horizon_s": 86400,
+        "cpu_seconds": 47.236201,
+        "wall_seconds": 47.39108045899775,
+        "scientific_skill": null,
+        "historical_skill": null,
+        "effective_parameter_count": null,
+        "skill_per_cpu_hour": null,
+        "limitations": [
+          "Synthetic constant landscape and repeated daily-statistic forcing; not a historical prediction.",
+          "Raster cell support defines initial burned area; true ignition polygon area is separately declared.",
+          "No accepted campaign, human rights/scenario review or complete effective-parameter inventory."
+        ]
+      },
+      "record_sha256": "80daccda9026c87ebbef101ec549b0fe5961b2ff144f3124c101690f78cd5875",
+      "native_receipt_sha256": "6e5f72e320acb32a791432193828ce82c2724c495816d72a0c770c2ec4cb3c27",
+      "geometry_sha256": "44771814a42d3e171c3c88c75182fc883e8347785d9ad5c8855a61aeba53b1fe"
+    },
+    {
+      "model_id": "farsite",
+      "candidate_id": "fuel4-seed102",
+      "path": "farsite/results/review-v2-20261206/fuel4-seed102/review/diagnostic.json",
+      "metrics": {
+        "sigma": 0.5108384846199056,
+        "intercept": 0,
+        "scaling_area_ratio": 649081.0,
+        "distance_half": 0.010838484619905553,
+        "distance_two_thirds": 0.15582818204676108,
+        "newly_burned_area_m2": 584172000.0,
+        "fastest_equivalent_radius_m_s": 0.16123629577214663,
+        "initial_area_m2": 900.0,
+        "final_area_m2": 584172900.0,
+        "horizon_s": 86400,
+        "cpu_seconds": 46.924216,
+        "wall_seconds": 47.008870249963365,
+        "scientific_skill": null,
+        "historical_skill": null,
+        "effective_parameter_count": null,
+        "skill_per_cpu_hour": null,
+        "limitations": [
+          "Synthetic constant landscape and repeated daily-statistic forcing; not a historical prediction.",
+          "Raster cell support defines initial burned area; true ignition polygon area is separately declared.",
+          "No accepted campaign, human rights/scenario review or complete effective-parameter inventory."
+        ]
+      },
+      "record_sha256": "34f64fc7445dfd16eb592e2b1ecf46e82068b35efb9babd6fd826141822dee8b",
+      "native_receipt_sha256": "b529e1faf353be98305acb76ecfc0292fd457f1229baf087749bdeebd51a91ac",
+      "geometry_sha256": "44771814a42d3e171c3c88c75182fc883e8347785d9ad5c8855a61aeba53b1fe"
+    },
+    {
+      "model_id": "farsite",
+      "candidate_id": "fuel4-seed103",
+      "path": "farsite/results/review-v2-20261206/fuel4-seed103/review/diagnostic.json",
+      "metrics": {
+        "sigma": 0.5108384846199056,
+        "intercept": 0,
+        "scaling_area_ratio": 649081.0,
+        "distance_half": 0.010838484619905553,
+        "distance_two_thirds": 0.15582818204676108,
+        "newly_burned_area_m2": 584172000.0,
+        "fastest_equivalent_radius_m_s": 0.16123629577214663,
+        "initial_area_m2": 900.0,
+        "final_area_m2": 584172900.0,
+        "horizon_s": 86400,
+        "cpu_seconds": 47.17342300000001,
+        "wall_seconds": 47.27240250003524,
+        "scientific_skill": null,
+        "historical_skill": null,
+        "effective_parameter_count": null,
+        "skill_per_cpu_hour": null,
+        "limitations": [
+          "Synthetic constant landscape and repeated daily-statistic forcing; not a historical prediction.",
+          "Raster cell support defines initial burned area; true ignition polygon area is separately declared.",
+          "No accepted campaign, human rights/scenario review or complete effective-parameter inventory."
+        ]
+      },
+      "record_sha256": "2c819e0421d38e8d71e07ae23d1c0fd1d46d44525d005caea6e789620e7a1b20",
+      "native_receipt_sha256": "a8471c8bccd216db5525b050a69c2df53f6e0ed7f7715b37e1b66e42811ed8b9",
+      "geometry_sha256": "44771814a42d3e171c3c88c75182fc883e8347785d9ad5c8855a61aeba53b1fe"
+    },
+    {
+      "model_id": "farsite",
+      "candidate_id": "fuel8-seed101",
+      "path": "farsite/results/review-v2-20261206/fuel8-seed101/review/diagnostic.json",
+      "metrics": {
+        "sigma": 0.5240720965954608,
+        "intercept": 0,
+        "scaling_area_ratio": 340.0,
+        "distance_half": 0.024072096595460835,
+        "distance_two_thirds": 0.1425945700712058,
+        "newly_burned_area_m2": 305100.0,
+        "fastest_equivalent_radius_m_s": 0.02920460185412383,
+        "initial_area_m2": 900.0,
+        "final_area_m2": 306000.0,
+        "horizon_s": 86400,
+        "cpu_seconds": 4.258045,
+        "wall_seconds": 4.3125262500252575,
+        "scientific_skill": null,
+        "historical_skill": null,
+        "effective_parameter_count": null,
+        "skill_per_cpu_hour": null,
+        "limitations": [
+          "Synthetic constant landscape and repeated daily-statistic forcing; not a historical prediction.",
+          "Raster cell support defines initial burned area; true ignition polygon area is separately declared.",
+          "No accepted campaign, human rights/scenario review or complete effective-parameter inventory."
+        ]
+      },
+      "record_sha256": "485dba9491712992abc46f0ec7abe5d042aff660c312f02a94983f0513eaa622",
+      "native_receipt_sha256": "9d65e7c83738b8a0560c2d9e3428eb5a21063377b61d9d6ee9f595a4a80c23aa",
+      "geometry_sha256": "021d6216719611472a58bc9a3bd0d283ad67bcc9976d0e90119d8bddf4b1485c"
+    },
+    {
+      "model_id": "farsite",
+      "candidate_id": "fuel8-seed102",
+      "path": "farsite/results/review-v2-20261206/fuel8-seed102/review/diagnostic.json",
+      "metrics": {
+        "sigma": 0.5240720965954608,
+        "intercept": 0,
+        "scaling_area_ratio": 340.0,
+        "distance_half": 0.024072096595460835,
+        "distance_two_thirds": 0.1425945700712058,
+        "newly_burned_area_m2": 305100.0,
+        "fastest_equivalent_radius_m_s": 0.02920460185412383,
+        "initial_area_m2": 900.0,
+        "final_area_m2": 306000.0,
+        "horizon_s": 86400,
+        "cpu_seconds": 4.261025,
+        "wall_seconds": 4.37404400005471,
+        "scientific_skill": null,
+        "historical_skill": null,
+        "effective_parameter_count": null,
+        "skill_per_cpu_hour": null,
+        "limitations": [
+          "Synthetic constant landscape and repeated daily-statistic forcing; not a historical prediction.",
+          "Raster cell support defines initial burned area; true ignition polygon area is separately declared.",
+          "No accepted campaign, human rights/scenario review or complete effective-parameter inventory."
+        ]
+      },
+      "record_sha256": "42ff3a7d85695e762faeae37811d450cbccc9d32a85cb9822c5e2b4576fd7bc9",
+      "native_receipt_sha256": "b53cc4fefa23d57822b5012ba2293203ad088710f5f01820b92b112a9852237b",
+      "geometry_sha256": "021d6216719611472a58bc9a3bd0d283ad67bcc9976d0e90119d8bddf4b1485c"
+    },
+    {
+      "model_id": "farsite",
+      "candidate_id": "fuel8-seed103",
+      "path": "farsite/results/review-v2-20261206/fuel8-seed103/review/diagnostic.json",
+      "metrics": {
+        "sigma": 0.5240720965954608,
+        "intercept": 0,
+        "scaling_area_ratio": 340.0,
+        "distance_half": 0.024072096595460835,
+        "distance_two_thirds": 0.1425945700712058,
+        "newly_burned_area_m2": 305100.0,
+        "fastest_equivalent_radius_m_s": 0.02920460185412383,
+        "initial_area_m2": 900.0,
+        "final_area_m2": 306000.0,
+        "horizon_s": 86400,
+        "cpu_seconds": 4.269285,
+        "wall_seconds": 4.410611875005998,
+        "scientific_skill": null,
+        "historical_skill": null,
+        "effective_parameter_count": null,
+        "skill_per_cpu_hour": null,
+        "limitations": [
+          "Synthetic constant landscape and repeated daily-statistic forcing; not a historical prediction.",
+          "Raster cell support defines initial burned area; true ignition polygon area is separately declared.",
+          "No accepted campaign, human rights/scenario review or complete effective-parameter inventory."
+        ]
+      },
+      "record_sha256": "75dab9473cc046e499ee98aa84e91b3d3385555dc0522996cfe5fd80e28a8113",
+      "native_receipt_sha256": "34d5b7b5d7a99f0c7f81c56a40ade08df6c856a35a366aba756cdefeda38d095",
+      "geometry_sha256": "021d6216719611472a58bc9a3bd0d283ad67bcc9976d0e90119d8bddf4b1485c"
+    }
+  ],
+  "exclusions": [],
+  "deferred": [
+    {
+      "model_id": "wfds",
+      "reason": "Verified heat-transfer component has no wildfire perimeter benchmark adapter"
+    },
+    {
+      "competition": "historical",
+      "reason": "Aligned predictive fuel/forcing/ignition inputs and held-out observed sequences are not curated"
+    },
+    {
+      "competition": "efficiency",
+      "reason": "Reviewed complete parameter inventories and matched historical skill are unavailable"
+    }
+  ]
+}

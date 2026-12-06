@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0.0",
+  "scenario_id": "fired-429894-60d-development",
+  "event_id": "429894",
+  "status": "data-preparation",
+  "measurement_epsg": 32610,
+  "reference_first_date": "2020-08-15",
+  "reference_last_date": "2020-10-18",
+  "reference_snapshots": 61,
+  "horizon_days": 60,
+  "horizon_s": 5184000,
+  "native_timestep_minutes": 10,
+  "historical_evaluation_interval_s": 86400,
+  "scaling_observation_interval_s": 600,
+  "domain_bounds_m": [
+    481200,
+    4352520,
+    571200,
+    4442520
+  ],
+  "domain_area_m2": 8100000000,
+  "resolution_m": 30,
+  "landscape_pixels": 9000000,
+  "domain_selection": "Fixed 90 km square centered on first observed state; no future reference used to enlarge domain. Boundary censoring remains checked.",
+  "reference_receipt": {
+    "schema_version": "1.0.0",
+    "source_id": "fired-daily",
+    "source_version": "existing-cache-nov2001-march2021-name-only",
+    "selection": {
+      "event_id": "429894",
+      "epsg": 32610,
+      "time_origin": "first observed calendar date; not physical ignition",
+      "operator": "union-daily-increments-v1",
+      "missing_dates": "retained as gaps"
+    },
+    "subset_sha256": "a0a49d28a34b8cdeca2d0d2615139a1cef70d0485206b294920528abdae4e7b2",
+    "source_hash_status": "manifest-declared; not independently rehashed",
+    "catalog_entry_sha256": "1dd5dfee52f4909de850b976741a2f9b92f4f096fbb75596c52edf5d55ab1253",
+    "license": "exact-asset-license-unverified",
+    "citation": "Balch et al. (2020), Remote Sensing 12, 3498. https://doi.org/10.3390/rs12213498",
+    "public_redistribution": "not-approved",
+    "whole_source_copied": false
+  },
+  "fuel_source": "landfire-farsite-2016",
+  "required_weather": [
+    "vs",
+    "th",
+    "tmmx",
+    "tmmn",
+    "rmin",
+    "rmax",
+    "pr",
+    "fm100"
+  ],
+  "weather_request_max_days": 31,
+  "engine_commit": "4537d60ab013fa91d0b49d8efb385ffb1b3ddd13",
+  "runtime_target": "JS2 self-hosted CPU container; runner authorization not yet confirmed",
+  "native_wall_timeout_seconds": 151200,
+  "runtime_budget_status": "proposed; operator confirms allocation before dispatch",
+  "notes": [
+    "60 simulation days, not60 wall-clock days.",
+    "First observation is assimilated for development; not independent ignition forecast.",
+    "Long-run completion/uncensored data and official acceptance not established."
+  ]
+}

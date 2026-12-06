@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0.0",
+  "model_id": "farsite",
+  "status": "review-candidates-available",
+  "accepted_entries": 0,
+  "officially_rankable": false,
+  "source_revision": "6c5831972740554d0ea1aa251a0a875a86b0d016",
+  "working_tree": "uncommitted implementation; not an immutable campaign pin",
+  "engine_commit": "4537d60ab013fa91d0b49d8efb385ffb1b3ddd13",
+  "license_notice_sha256": "10b8a081d75c336ce55e9ce9c4ab57ca09ff3f0eee335ee52bfbcf9c5856ac59",
+  "license_interpretation": "Pinned public fork carries federal-work notice and BSD contribution terms; dependencies, data and intended publication require review.",
+  "native_review_runs": 9,
+  "scenario_count": 3,
+  "geometry_identical_within_seeds": true,
+  "snapshots_per_run": 145,
+  "cohort_native_cpu_seconds": 220.67576400000002,
+  "historical_7d": "timeout240s",
+  "historical_2d": "completed;censored;not-rankable",
+  "historical_sources": "Six FIRED snapshots; eight daily weather variables; eight registered numeric landscape layers staged locally.",
+  "container_verification": "Native ARM64 Linux image built and simulated fuel8; local identity recorded, not published.",
+  "benchmarks": {
+    "scaling-half": {
+      "review_output_available": true,
+      "accepted": false
+    },
+    "scaling-two-thirds": {
+      "review_output_available": true,
+      "accepted": false
+    },
+    "largest": {
+      "review_output_available": true,
+      "accepted": false
+    },
+    "fastest": {
+      "review_output_available": true,
+      "accepted": false
+    },
+    "historical": {
+      "review_output_available": true,
+      "accepted": false
+    }
+  },
+  "efficiency": {
+    "native_compute_and_declared_data": true,
+    "effective_parameter_inventory_complete": false,
+    "full_cost_scope_complete": false,
+    "roi_eligible": false
+  },
+  "remaining": [
+    "Ratified matched campaign and real human source/rights/scenario/accounting review",
+    "Full effective parameter/default/fuel coefficient inventory",
+    "Uncensored independently reviewed historical cohort and temporal forcing",
+    "Common scaling range/cohort and proposed replication/size support",
+    "Durable authorized artifacts and immutable source/worker/scoring pins"
+  ],
+  "generated_at": "2026-12-06T15:10:37.079153+00:00",
+  "long_campaign": {
+    "horizon_days": 60,
+    "event_id": "429894",
+    "inputs": "staged-and-hash-verified-preview",
+    "native_execution": "not-run",
+    "compute_blocker": "No Burnament/FARSITE self-hosted runner registered; source changes unpublished."
+  }
+}

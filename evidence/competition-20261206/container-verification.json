@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0.0",
+  "kind": "native-container-verification",
+  "engine_commit": "4537d60ab013fa91d0b49d8efb385ffb1b3ddd13",
+  "local_image_config_digest": "sha256:06edda60ec441854ba7c93c079d33b2dae5a6d6eb016575c9159cd542ab5844c",
+  "registry_manifest_digest": null,
+  "published": false,
+  "network": "none",
+  "memory_limit_bytes": 1073741824,
+  "cpus_limit": 2,
+  "user": "host-nonroot",
+  "native_output_sha256": "1073abea15633267f0615bd0f6fd3f4f038c703f122f81a3ab0008ae8ada377f",
+  "rows": [
+    {
+      "time_s": 0,
+      "area_m2": 900.0,
+      "perimeter_m": 120.0,
+      "boundary_clipped": false
+    },
+    {
+      "time_s": 86400,
+      "area_m2": 306000.0,
+      "perimeter_m": 2460.0,
+      "boundary_clipped": false
+    }
+  ],
+  "timing_comparison": "not measured as matched native CPU; no efficiency inference",
+  "status": "completed",
+  "officially_rankable": false
+}

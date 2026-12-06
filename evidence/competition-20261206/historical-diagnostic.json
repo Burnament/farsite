@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0.0",
+  "purpose": "development-hindcast-diagnostic",
+  "model_id": "farsite",
+  "event_id": "427976",
+  "officially_rankable": false,
+  "cutoff": "First observed FIRED calendar date used as assimilated initial state; unreviewed midnight alignment.",
+  "times_s": [
+    0,
+    86400,
+    172800
+  ],
+  "metrics": {
+    "mean_iou": 0.13034296725914263,
+    "mean_relative_area_error": 7.12213185991807,
+    "persistence_relative_area_error": 0.50259203320362,
+    "area_skill_vs_persistence": -13.170801344621815,
+    "normalized_increment_error": 19.542517938928796,
+    "developmental_area_error": 0.30220694181490826,
+    "evaluated_snapshots": 2
+  },
+  "boundary_clipped": true,
+  "initial_native_area_m2": 5042700.0,
+  "initial_observed_area_m2": 5167190.399861505,
+  "native_receipt_sha256": "8920d70df9697aa3e32690e715f7a62095eb0776101cf8de64e4928307b1e61c",
+  "geometry_sha256": "326e414b28bb2ebc0107a4207cbeb8228255c167361547427e68df30bd925a85",
+  "reference_receipt_sha256": "4c740d59eeec05f758ab73ae7a18ba22260443cde2c75ff84d577cc1276b38ff",
+  "cpu_seconds": 64.822435,
+  "wall_seconds": 64.90513112500776,
+  "limitations": [
+    "One development event, not held out or accepted.",
+    "Daily-derived hourly forcing and historical fuel/terrain units/cutoff not reviewed.",
+    "Initial observation is assimilated and excluded from future-time accuracy averages.",
+    "7-day attempt timed out at240 seconds; 2-day prefix is a separate developmental task, not substituted into a fixed full-event campaign."
+  ]
+}

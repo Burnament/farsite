@@ -1,0 +1,26 @@
+name: Build pinned FARSITE native engine
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Build the actual public native engine
+        run: docker build -f containers/native/Dockerfile -t burnament-farsite-native:review .
+      - name: Record build identity without claiming a simulation
+        run: |
+          docker image inspect burnament-farsite-native:review --format '{{.Id}}' > native-image-config-digest.txt
+          docker run --rm --network none --read-only --entrypoint sha256sum burnament-farsite-native:review /opt/farsite/src/TestFARSITE > native-executable-sha256.txt
+          echo 'Built the pinned public FARSITE fork. No simulation, registry publication or tournament approval is implied.' >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v7
+        with:
+          name: farsite-native-build-identities
+          path: |
+            native-image-config-digest.txt
+            native-executable-sha256.txt

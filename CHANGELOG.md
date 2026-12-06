@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-06 — Long-duration external compute
+
+- Prepared a separate 60-day FIRED development case with 61-day bounded weather support and a 90 km tiled landscape. Added chunked weather windows, bounded tiling, streaming geometry export and a JS2 return adapter. No60-day native completion is claimed; preview dispatch is blocked until reviewed source publishing and authorized runner registration.
+
+## 2026-12-06 — Competition preparation
+
+- Added fresh pinned native builds/container automation, generated 24-hour scenarios, a hash-bound projected FARSITE arrival adapter and fixed-cohort runner. Produced nine uncensored synthetic review runs and a successful native Linux container execution.
+- Staged real FIRED/gridMET/LANDFIRE historical development inputs through the data commons. Preserved a seven-day timeout and a completed but clipped, poor-performing two-day initialized hindcast; no official acceptance or rights approval inferred.
+
 ## Repository roles and agent readiness — 2026-12-04
 
 - Define repository ownership, canonical agent guidance, discovery pointer and append-only public prompt-log conventions.

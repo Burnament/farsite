@@ -4,6 +4,8 @@ site_url: https://burnament.github.io/farsite/
 repo_url: https://github.com/Burnament/farsite
 repo_name: Burnament/farsite
 nav:
+  - Sixty-day JS2 compute: js2-compute.md
+  - Competition readiness: competition-readiness.md
   - Optimization: optimization.md
   - Benchmark goals: benchmark-goals.md
   - Tournament rules: tournament-rules.md

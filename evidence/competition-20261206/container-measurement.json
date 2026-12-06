@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "purpose": "native-measurement-helper-verification",
+  "scenario": "24h-fuel8-control;not60day-run",
+  "measurement": {
+    "status": "completed",
+    "exit_code": 0,
+    "timed_out": false,
+    "wall_seconds": 5.264091295,
+    "cpu_seconds": 2.625771,
+    "peak_process_rss_bytes": 124784640,
+    "scope": "native Linux process tree; excludes host preparation, image build and transport",
+    "architecture": "aarch64",
+    "os": "Linux",
+    "executable_sha256": "b09b2696aba2681f1702c3ec3b8cc3999b47ff79bbb908907517557b2edcd182",
+    "engine_source_file_sha256": "1370ebe092cfd4d133e2d7eb2608c130242682d63c0e0bbe2480582e44f6dada"
+  },
+  "officially_rankable": false
+}
